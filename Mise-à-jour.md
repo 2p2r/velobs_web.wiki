@@ -12,9 +12,19 @@ Celui-ci vous demandera :
 Il vérifiera un minimum de choses  : 
 * existence des répertoires précités, 
 * absence des fichiers key.php et key.js dans le répertoire où se trouve la version de VelObs à passer en production
+
 Si tout est OK, il : 
 * copiera velobsProd/resources/pictures dans velobsNewVersion/resources (photos associés aux observations)
 * copiera velobsProd/resources/icon/marker dans velobsNewVersion/resources/icon/ (icônes associées aux catégories d'observation)
 * copiera velobsProd/lib/php/key.php dans velobsNewVersion/lib/php/ (fichier de config)
 * copiera velobsProd/lib/js/key.js dans velobsNewVersion/lib/js/ (fichier de config)
-Modifier le contenu de velobsNewVersion/lib/php/key.php et velobsNewVersion/lib/js/key.js en fonction du contenu des fichiers respectivement velobsNewVersion/lib/php/key.php.template et velobsNewVersion/lib/js/key.js.template
+
+
+Modifier le contenu de velobsNewVersion/lib/php/key.php et velobsNewVersion/lib/js/key.js en fonction du contenu des fichiers respectivement velobsNewVersion/lib/php/key.php.template et velobsNewVersion/lib/js/key.js.template (non nécessaire pour passer de la version 1.2 à 1.3, aucune modification n'y ayant été apportée)
+
+Après cela, le script : 
+* donnera les droits d'écriture sur les répertoires velobsNewVersion/resources/pictures, velobsNewVersion/resources/icons, velobsNewVersion/resources/csv (répertoire où sont enregistrés les fichiers plats contenant les observations en téléchargement)
+* switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd 
+* exécutera velobsProd/resources/upgrade/upgradeSQL-V1_3.php
+Ce script php permet de fusionner automatiquement les tables photos et commentaires de la version 1.2 et antérieures , dans la table commentaires de façon à n'avoir plus qu'une seule table permettant d'améliorer cette fonctionnalité (lien entre texte et photo + e-mail de la personne qui a soumis)
+
