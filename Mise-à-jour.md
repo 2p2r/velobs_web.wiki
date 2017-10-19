@@ -1,4 +1,4 @@
-# Vers la version 1.3 (page en cours de rédaction, version non encore validée)
+# Vers la version 1.3
 * Vous pouvez passer à la version 1.3 depuis n'importe quelle version antérieure
 * Téléchargez le fichier zip contenant les sources de la version 1.3 (lien à venir)
 * transférez le fichier zip sur le serveur, au même niveau de l'arborescence que le HOME de votre instance de VelObs en production (e.g. velobsProd)
@@ -27,6 +27,7 @@ Après cela, le script :
 * switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd 
 * exécutera velobsProd/resources/upgrade/upgradeSQL-V1_3.php
 Ce script php permet de fusionner automatiquement les tables photos et commentaires de la version 1.2 et antérieures , dans la table commentaires de façon à n'avoir plus qu'une seule table permettant d'améliorer cette fonctionnalité (lien entre texte et photo + e-mail de la personne qui a soumis)
+**PS : si des erreurs d'exécution sur le serveur en local apparaissent, avec des messages du genre `PHP Warning:  mysql_query(): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)`, exécuter ce script via un navigateur web à l'adresse : URL_VELOBS/resources/upgrade/upgradeSQL-V1_3.php**
 
 Ci-dessous une capture d'écran du passage à la version V1_3 : 
 ![](https://user-images.githubusercontent.com/10177830/31769193-de2dd940-b4d2-11e7-89e4-dd5f44910c84.png)
