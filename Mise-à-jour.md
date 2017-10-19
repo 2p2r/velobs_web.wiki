@@ -28,3 +28,6 @@ Après cela, le script :
 * exécutera velobsProd/resources/upgrade/upgradeSQL-V1_3.php
 Ce script php permet de fusionner automatiquement les tables photos et commentaires de la version 1.2 et antérieures , dans la table commentaires de façon à n'avoir plus qu'une seule table permettant d'améliorer cette fonctionnalité (lien entre texte et photo + e-mail de la personne qui a soumis)
 
+Ci-dessous une capture d'écran du passage à la version V1_3 : 
+![](https://user-images.githubusercontent.com/10177830/31769193-de2dd940-b4d2-11e7-89e4-dd5f44910c84.png)
+
