@@ -1,14 +1,16 @@
 # Vers la version 1.3
 * Vous pouvez passer à la version 1.3 depuis n'importe quelle version antérieure
-* Téléchargez le fichier zip contenant les sources de la version 1.3 (lien à venir)
+* Téléchargez le fichier zip contenant les sources de la version 1.3 ([informations et sources](https://github.com/2p2r/velobs_web/releases/tag/V1.3))
 * transférez le fichier zip sur le serveur, au même niveau de l'arborescence que le HOME de votre instance de VelObs en production (e.g. velobsProd)
 * dézippez le fichier zip, vous obtiendrez le répertoire de VelObs "velobsNewVersion"
 * copiez le fichier velobsNewVersion/upgradeVelobs.sh au même niveau que velobsNewVersion et velobsProd
-* exécutez la commande `sh upgradeVelobs.sh` et s suivez les instructions du script de mise à jour.
+* exécutez la commande `sh upgradeVelobs.sh` et suivez les instructions du script de mise à jour.
 
 Celui-ci vous demandera : 
 * le nom du répertoire (en relatif) où se trouve la version de VelObs à passer en production (e.g. velobsNewVersion)
 * le nom du répertoire (en relatif) où se trouve la version de VelObs en production (e.g. velobsProd)
+*un nom de version (ne rien mettre, il prendra par défaut la valeur V1_3)
+
 Il vérifiera un minimum de choses  : 
 * existence des répertoires précités, 
 * absence des fichiers key.php et key.js dans le répertoire où se trouve la version de VelObs à passer en production
@@ -24,9 +26,9 @@ Modifier le contenu de velobsNewVersion/lib/php/key.php et velobsNewVersion/lib/
 
 Après cela, le script : 
 * donnera les droits d'écriture sur les répertoires velobsNewVersion/resources/pictures, velobsNewVersion/resources/icons, velobsNewVersion/resources/csv (répertoire où sont enregistrés les fichiers plats contenant les observations en téléchargement)
-* switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd 
+* switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd)
 * exécutera velobsProd/resources/upgrade/upgradeSQL-V1_3.php
-Ce script php permet de fusionner automatiquement les tables photos et commentaires de la version 1.2 et antérieures , dans la table commentaires de façon à n'avoir plus qu'une seule table permettant d'améliorer cette fonctionnalité (lien entre texte et photo + e-mail de la personne qui a soumis)
+Ce script php permet de fusionner automatiquement les tables photos et commentaires de la version 1.2 et antérieures , dans la table commentaires de façon à n'avoir plus qu'une seule table permettant d'améliorer cette fonctionnalité (lien entre texte et photo + e-mail de la personne qui a soumis + date de création)
 **PS : si des erreurs d'exécution sur le serveur en local apparaissent, avec des messages du genre `PHP Warning:  mysql_query(): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)`, exécuter ce script via un navigateur web à l'adresse : URL_VELOBS/resources/upgrade/upgradeSQL-V1_3.php**
 
 Ci-dessous une capture d'écran du passage à la version V1_3 : 
