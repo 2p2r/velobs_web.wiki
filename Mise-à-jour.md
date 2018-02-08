@@ -1,4 +1,4 @@
-#Procédure globale 
+# Procédure globale 
 
 * Téléchargez le fichier zip contenant les sources de la dernière version ([informations et sources](https://github.com/2p2r/velobs_web/releases/latest))
 * transférez le fichier zip sur le serveur, au même niveau de l'arborescence que le HOME de votre instance de VelObs en production (e.g. velobsProd)
@@ -33,11 +33,11 @@ Après cela, le script :
 Ci-dessous une capture d'écran du passage à la version V1_3 : 
 ![](https://user-images.githubusercontent.com/10177830/31769193-de2dd940-b4d2-11e7-89e4-dd5f44910c84.png)
 
-Vers la version 1.3
+# Vers la version 1.3
 * Vous pouvez passer à la version 1.3 depuis n'importe quelle version antérieure
 * le script URL_VELOBS/resources/upgrade/upgradeSQL-V1_3.php permet de fusionner automatiquement les tables photos et commentaires de la version 1.2 et antérieures , dans la table commentaires de façon à n'avoir plus qu'une seule table permettant d'améliorer cette fonctionnalité (lien entre texte et photo + e-mail de la personne qui a soumis + date de création)
 
-Vers la version 1.4.2
+# Vers la version 1.4.2
 * Vous pouvez passer à la version 1.4.2 depuis n'importe quelle version >= 1.3
 * je n'ai pas pris le temps de créer le script php permettant de mettre à jour l'encodage de la base de données - il faut exécuter les requêtes SQL présentes dans l'issue #94
 * le fichier URL_VELOBS/lib/js/key.js doit être mis à jour avec l'ajout de la variable LOAD_ALL_OBSERVATIONS_DEFAULT (cf fichier key.js.template)
