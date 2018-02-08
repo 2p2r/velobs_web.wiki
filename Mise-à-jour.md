@@ -39,7 +39,7 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 
 # Vers la version 1.4.2
 * Vous pouvez passer à la version 1.4.2 depuis n'importe quelle version >= 1.3
-* je n'ai pas pris le temps de créer le script php permettant de mettre à jour l'encodage de la base de données - il faut exécuter les requêtes SQL présentes dans l'issue #94
+* je n'ai pas pris le temps de créer le script php permettant de mettre à jour l'encodage de la base de données - il faut exécuter les requêtes SQL présentes dans l'issue [#94](https://github.com/2p2r/velobs_web/issues/94)
 * le fichier URL_VELOBS/lib/js/key.js doit être mis à jour avec l'ajout de la variable LOAD_ALL_OBSERVATIONS_DEFAULT (cf fichier key.js.template)
 
 
