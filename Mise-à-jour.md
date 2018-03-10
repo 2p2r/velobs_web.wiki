@@ -46,5 +46,6 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 * Vous pouvez passer à la version 1.4.3 depuis n'importe quelle version >= 1.3
 * Si upgrade depuis une version < 1.4.2, il faut exécuter les requêtes SQL présentes dans l'issue [#94](https://github.com/2p2r/velobs_web/issues/94)
 * le fichier URL_VELOBS/lib/js/key.js doit être mis à jour avec l'ajout de la variable LOAD_ALL_OBSERVATIONS_DEFAULT, la définition des layers... (cf fichier key.js.template)
+* le fichier URL_VELOBS/lib/php/key.php doit être mis à jour avec l'ajout des constantes INCLUDE_CODE_HTML_PUBLIC (code HTML inclus en fin de fichier index.php) et INCLUDE_CODE_HTML_ADMIN (code HTML inclus en fin de fichier admin.php)
 
 
