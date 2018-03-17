@@ -28,7 +28,7 @@ Après cela, le script :
 * donnera les droits d'écriture sur les répertoires velobsNewVersion/resources/pictures, velobsNewVersion/resources/icons, velobsNewVersion/resources/csv (répertoire où sont enregistrés les fichiers plats contenant les observations en téléchargement)
 * switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd)
 * exécutera velobsProd/resources/upgrade/upgradeSQL-[NumeroDeVersion].php. Ce script php permet d'exécuter des requêtes SQL nécessaires à la mise à jour de VelObs
-**PS : si des erreurs d'exécution sur le serveur en local apparaissent, avec des messages du genre `PHP Warning:  mysql_query(): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)`, exécuter ce script via un navigateur web à l'adresse : URL_VELOBS/resources/upgrade/upgradeSQL-V1_3.php**
+**PS : si des erreurs d'exécution sur le serveur en local apparaissent, avec des messages du genre `PHP Warning:  mysql_query(): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)`, exécuter ce script via un navigateur web à l'adresse : URL_VELOBS/resources/upgrade/upgradeSQL-[NumeroDeVersion].php**
 
 Ci-dessous une capture d'écran du passage à la version V1_3 : 
 ![](https://user-images.githubusercontent.com/10177830/31769193-de2dd940-b4d2-11e7-89e4-dd5f44910c84.png)
@@ -48,4 +48,6 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 * le fichier URL_VELOBS/lib/js/key.js doit être mis à jour avec l'ajout de la variable LOAD_ALL_OBSERVATIONS_DEFAULT, la définition des layers... (cf fichier key.js.template)
 * le fichier URL_VELOBS/lib/php/key.php doit être mis à jour avec l'ajout des constantes INCLUDE_CODE_HTML_PUBLIC (code HTML inclus en fin de fichier index.php) et INCLUDE_CODE_HTML_ADMIN (code HTML inclus en fin de fichier admin.php)
 
-
+# Vers la version 1.5
+* Vous pouvez passer à la version 1.5 depuis n'importe quelle version >= 1.4.2
+* le script resources/upgrade/upgradeSQL-V1_5.php doit être exécuté (cryptage des mots de passe pour plus de sécurité)
