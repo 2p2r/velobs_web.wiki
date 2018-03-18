@@ -51,3 +51,7 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 # Vers la version 1.5
 * Vous pouvez passer à la version 1.5 depuis n'importe quelle version >= 1.4.2
 * le script resources/upgrade/upgradeSQL-V1_5.php doit être exécuté (cryptage des mots de passe pour plus de sécurité)
+* le fichier lib/php/key.php doit être modifié : 
+    * la constante HOST doit être renommée en DB_HOST
+    * ajout le port à DB_HOST (e.g. "define('DB_HOST', 'localhost');" devient "define('DB_HOST', 'localhost:3306');")
+    * la constante PORT peut être supprimée
