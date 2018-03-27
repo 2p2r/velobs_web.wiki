@@ -55,4 +55,6 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
     * la constante HOST doit être renommée en DB_HOST
     * ajouter le port mysql utilisé à DB_HOST (e.g. "define('DB_HOST', 'localhost');" devient "define('DB_HOST', 'localhost:3306');")
     * la constante PORT peut être supprimée
-    * ajouter la constante PAGE_TITLE ("define('PAGE_TITLE','VelObs'); //text inserted in the title of the web page index.php")
+    * ajouter la constante PAGE_TITLE (e.g. "define('PAGE_TITLE','VelObs'); //text inserted in the title of the web page index.php")
+    * ajouter la constante INCLUDE_CODE_HTML_PUBLIC_LOADING (e.g. define('INCLUDE_CODE_HTML_PUBLIC_LOADING','VelObs - <a href="https://www.2p2r.org/" target="_blank">2P2R</a>');//html code displayed during the loading of the application)
+	
