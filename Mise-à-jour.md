@@ -48,10 +48,11 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 * le fichier URL_VELOBS/lib/js/key.js doit être mis à jour avec l'ajout de la variable LOAD_ALL_OBSERVATIONS_DEFAULT, la définition des layers... (cf fichier key.js.template)
 * le fichier URL_VELOBS/lib/php/key.php doit être mis à jour avec l'ajout des constantes INCLUDE_CODE_HTML_PUBLIC (code HTML inclus en fin de fichier index.php) et INCLUDE_CODE_HTML_ADMIN (code HTML inclus en fin de fichier admin.php)
 
-# Vers la version 1.5
+# Vers la version 1.5 (en cours de rédaction, la V1.5 n'est pas releasée)
 * Vous pouvez passer à la version 1.5 depuis n'importe quelle version >= 1.4.2
 * le script resources/upgrade/upgradeSQL-V1_5.php doit être exécuté (cryptage des mots de passe pour plus de sécurité)
 * le fichier lib/php/key.php doit être modifié : 
     * la constante HOST doit être renommée en DB_HOST
-    * ajout le port à DB_HOST (e.g. "define('DB_HOST', 'localhost');" devient "define('DB_HOST', 'localhost:3306');")
+    * ajouter le port mysql utilisé à DB_HOST (e.g. "define('DB_HOST', 'localhost');" devient "define('DB_HOST', 'localhost:3306');")
     * la constante PORT peut être supprimée
+    * ajouter la constante PAGE_TITLE ("define('PAGE_TITLE','VelObs'); //text inserted in the title of the web page index.php")
