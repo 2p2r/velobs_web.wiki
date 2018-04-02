@@ -29,6 +29,7 @@ Après cela, le script :
 * switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd)
 * exécutera velobsProd/resources/upgrade/upgradeSQL-[NumeroDeVersion].php. Ce script php permet d'exécuter des requêtes SQL nécessaires à la mise à jour de VelObs
 **PS : si des erreurs d'exécution sur le serveur en local apparaissent, avec des messages du genre `PHP Warning:  mysql_query(): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)`, exécuter ce script via un navigateur web à l'adresse : URL_VELOBS/resources/upgrade/upgradeSQL-[NumeroDeVersion].php**
+
 **Effacez les scripts dans velobsProd/resources/upgrade/ une fois que vous avez validé la bonne exécution.**
 
 Ci-dessous une capture d'écran du passage à la version V1_3 : 
