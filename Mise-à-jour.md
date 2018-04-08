@@ -50,7 +50,7 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 * le fichier URL_VELOBS/lib/js/key.js doit être mis à jour avec l'ajout de la variable LOAD_ALL_OBSERVATIONS_DEFAULT, la définition des layers... (cf fichier key.js.template)
 * le fichier URL_VELOBS/lib/php/key.php doit être mis à jour avec l'ajout des constantes INCLUDE_CODE_HTML_PUBLIC (code HTML inclus en fin de fichier index.php) et INCLUDE_CODE_HTML_ADMIN (code HTML inclus en fin de fichier admin.php)
 
-# Vers la version 1.5 (en cours de rédaction, la V1.5 n'est pas releasée)
+# Vers la version 1.5 
 * Vous pouvez passer à la version 1.5 depuis n'importe quelle version >= 1.4.2
 * le script resources/upgrade/upgradeSQL-V1_5.php doit être exécuté (cryptage des mots de passe pour plus de sécurité)
 * le fichier lib/php/key.php doit être modifié : 
@@ -59,4 +59,9 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
     * la constante PORT peut être supprimée
     * ajouter la constante PAGE_TITLE (e.g. "define('PAGE_TITLE','VelObs'); //text inserted in the title of the web page index.php")
     * ajouter la constante INCLUDE_CODE_HTML_PUBLIC_LOADING (e.g. define('INCLUDE_CODE_HTML_PUBLIC_LOADING','VelObs - <a href="https://www.2p2r.org/" target="_blank">2P2R</a>');//html code displayed during the loading of the application)
+
+
+# Vers la version 1.5.1
+* Vous pouvez passer à la version 1.5.1 uniquement depuis la version 1.5
+* le champ reponsegrandtoulouse_poi de la table poi est renommé en reponse_collectivite_poi pour une meilleure généricité. Exécuter la requête suivante : ALTER TABLE poi CHANGE reponsegrandtoulouse_poi reponse_collectivite_poi mediumtext;
 	
