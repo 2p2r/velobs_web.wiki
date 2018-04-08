@@ -61,7 +61,7 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
     * ajouter la constante INCLUDE_CODE_HTML_PUBLIC_LOADING (e.g. define('INCLUDE_CODE_HTML_PUBLIC_LOADING','VelObs - <a href="https://www.2p2r.org/" target="_blank">2P2R</a>');//html code displayed during the loading of the application)
 
 
-# Vers la version 1.5.1
+# Vers la version 1.5.1 (non encore diffusée, en cours de tests)
 * Vous pouvez passer à la version 1.5.1 uniquement depuis la version 1.5
 * le champ reponsegrandtoulouse_poi de la table poi est renommé en reponse_collectivite_poi pour une meilleure généricité. Exécuter la requête suivante : ALTER TABLE poi CHANGE reponsegrandtoulouse_poi reponse_collectivite_poi mediumtext;
 	
