@@ -64,4 +64,7 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 # Vers la version 1.5.1 (non encore diffusée, en cours de tests)
 * Vous pouvez passer à la version 1.5.1 uniquement depuis la version 1.5
 * le champ reponsegrandtoulouse_poi de la table poi est renommé en reponse_collectivite_poi pour une meilleure généricité. Exécuter la requête suivante : ALTER TABLE poi CHANGE reponsegrandtoulouse_poi reponse_collectivite_poi mediumtext;
+* ajout d'une couleur à chaque statut donné par la collectivité pour différencier les observations sur la carte : 
+ALTER TABLE status ADD color_status varchar(20);
+UPDATE status SET color_status = 'black';
 	
