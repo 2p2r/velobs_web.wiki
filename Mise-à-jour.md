@@ -1,3 +1,4 @@
+**Avant toute mise à jour, pensez à faire une sauvegarde de la base de données**
 # Procédure globale 
 
 * Téléchargez le fichier zip contenant les sources de la dernière version ([informations et sources](https://github.com/2p2r/velobs_web/releases/latest))
