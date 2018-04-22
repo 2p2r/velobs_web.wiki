@@ -69,5 +69,12 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 ALTER TABLE status ADD color_status varchar(20);
 UPDATE status SET color_status = 'black';
 
+# Vers la version 1.5.2 (non encore diffusée, en cours de tests)
+* Vous pouvez passer à la version 1.5.2 uniquement depuis la version 1.5.1
+Requêtes SQL nécessaires : 
+* ALTER TABLE `commentaires` CHANGE `display_commentaires` `display_commentaires` VARCHAR(20) NOT NULL DEFAULT 'Non modéré';
+* update commentaires set display_commentaires = 'Non modéré' WHERE display_commentaires = 0;
+* update commentaires set display_commentaires = 'Modéré accepté' WHERE display_commentaires = 1;
+
 # Vers la version 2 (non encore diffusée, en cours de tests)
 	
