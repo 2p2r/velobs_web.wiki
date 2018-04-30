@@ -76,5 +76,5 @@ UPDATE status SET color_status = 'black';
   * update commentaires set display_commentaires = 'Non modéré' WHERE display_commentaires = 0;
   * update commentaires set display_commentaires = 'Modéré accepté' WHERE display_commentaires = 1;
 
-# Vers la version 2 (non encore diffusée, en cours de tests)
+# Vers la version 2 (non encore diffusée, en cours de dev)
 	
