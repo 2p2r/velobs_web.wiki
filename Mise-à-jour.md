@@ -28,8 +28,7 @@ Modifier le contenu de velobsNewVersion/lib/php/key.php et velobsNewVersion/lib/
 Après cela, le script : 
 * donnera les droits d'écriture sur les répertoires velobsNewVersion/resources/pictures, velobsNewVersion/resources/icons, velobsNewVersion/resources/csv (répertoire où sont enregistrés les fichiers plats contenant les observations en téléchargement)
 * switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd)
-* exécutera velobsProd/resources/upgrade/upgradeSQL-[NumeroDeVersion].php. Ce script php permet d'exécuter des requêtes SQL nécessaires à la mise à jour de VelObs
-**PS : si des erreurs d'exécution sur le serveur en local apparaissent, avec des messages du genre `PHP Warning:  mysql_query(): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)`, exécuter ce script via un navigateur web à l'adresse : URL_VELOBS/resources/upgrade/upgradeSQL-[NumeroDeVersion].php**
+* vous demandera d'exécuter le script URL_VelObs/resources/upgrade/upgradeSQL-[NumeroDeVersion].php s'il existe, après vous être connecté avec un compte administrateur sur VelObs. Ce script php permet d'exécuter des requêtes SQL nécessaires à la mise à jour de VelObs
 
 **Effacez les scripts dans velobsProd/resources/upgrade/ une fois que vous avez validé la bonne exécution.**
 
@@ -69,12 +68,9 @@ Ci-dessous une capture d'écran du passage à la version V1_3 :
 ALTER TABLE status ADD color_status varchar(20);
 UPDATE status SET color_status = 'black';
 
-# Vers la version 1.5.2 (non encore diffusée, en cours de tests)
+# Vers la version 1.5.2
 * Vous pouvez passer à la version 1.5.2 uniquement depuis la version 1.5.1
-Requêtes SQL nécessaires : 
-* ALTER TABLE `commentaires` CHANGE `display_commentaires` `display_commentaires` VARCHAR(20) NOT NULL DEFAULT 'Non modéré';
-* update commentaires set display_commentaires = 'Non modéré' WHERE display_commentaires = 0;
-* update commentaires set display_commentaires = 'Modéré accepté' WHERE display_commentaires = 1;
+* après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_5_2.php pour mettre à jour la base de données (meilleure configuration des priorités)
 
 # Vers la version 2 (non encore diffusée, en cours de tests)
 	
