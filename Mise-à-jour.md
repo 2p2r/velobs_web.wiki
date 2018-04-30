@@ -71,6 +71,10 @@ UPDATE status SET color_status = 'black';
 # Vers la version 1.5.2
 * Vous pouvez passer à la version 1.5.2 uniquement depuis la version 1.5.1
 * après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_5_2.php pour mettre à jour la base de données (meilleure configuration des priorités)
+* exécutez les requêtes SQL suivantes (oubli de ma part, elles auraient dû être ajoutées dans le script upgradeSQL-V1_5_2.php), cf [issue 151](https://github.com/2p2r/velobs_web/issues/151) : 
+ALTER TABLE commentaires CHANGE display_commentaires display_commentaires VARCHAR(20) NOT NULL DEFAULT 'Non modéré';
+update commentaires set display_commentaires = 'Non modéré' WHERE display_commentaires = 0;
+update commentaires set display_commentaires = 'Modéré accepté' WHERE display_commentaires = 1;
 
 # Vers la version 2 (non encore diffusée, en cours de tests)
 	
