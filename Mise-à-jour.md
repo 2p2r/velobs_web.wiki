@@ -6,6 +6,7 @@
 * dézippez le fichier zip, vous obtiendrez le répertoire de VelObs "velobsNewVersion"
 * copiez le fichier velobsNewVersion/upgradeVelobs.sh au même niveau que velobsNewVersion et velobsProd
 * exécutez la commande `sh upgradeVelobs.sh` et suivez les instructions du script de mise à jour.
+* si vous ne pouvez pas exécuter le script `upgradeVelobs.sh`...va falloir tout se faire à la mimine....mais ça va, c'est faisable ;)
 
 Celui-ci vous demandera : 
 * le nom du répertoire (en relatif) où se trouve la version de VelObs à passer en production (e.g. velobsNewVersion)
@@ -18,6 +19,7 @@ Il vérifiera un minimum de choses  :
 
 Si tout est OK, il : 
 * copiera velobsProd/resources/pictures dans velobsNewVersion/resources (photos associés aux observations)
+* copiera velobsProd/resources/images dans velobsNewVersion/resources (logos, images utilisées dans les interfaces)
 * copiera velobsProd/resources/icon/marker dans velobsNewVersion/resources/icon/ (icônes associées aux catégories d'observation)
 * copiera velobsProd/lib/php/key.php dans velobsNewVersion/lib/php/ (fichier de config)
 * copiera velobsProd/lib/js/key.js dans velobsNewVersion/lib/js/ (fichier de config)
@@ -75,6 +77,11 @@ UPDATE status SET color_status = 'black';
   * ALTER TABLE commentaires CHANGE display_commentaires display_commentaires VARCHAR(20) NOT NULL DEFAULT 'Non modéré';
   * update commentaires set display_commentaires = 'Non modéré' WHERE display_commentaires = 0;
   * update commentaires set display_commentaires = 'Modéré accepté' WHERE display_commentaires = 1;
+
+# Vers la version 1.6
+* Vous pouvez passer à la version 1.6 uniquement depuis la version 1.5.2
+* après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_6.php pour mettre à jour la base de données (gestion de l'historique des observations et des commentaires)
+* Attention : ce script installe un déclencheur (trigger) qui peut nécessiter des droits particuliers. Si ces déclencheurs ne sont pas créés, l'historisation ne se fera pas
 
 # Vers la version 2 (non encore diffusée, en cours de dev)
 	
