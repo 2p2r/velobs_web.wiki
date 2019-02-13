@@ -17,20 +17,21 @@ Il vérifiera un minimum de choses  :
 * existence des répertoires précités, 
 * absence des fichiers key.php et key.js dans le répertoire où se trouve la version de VelObs à passer en production
 
-Si tout est OK, il : 
-* copiera velobsProd/resources/pictures dans velobsNewVersion/resources (photos associés aux observations)
-* copiera velobsProd/resources/images dans velobsNewVersion/resources (logos, images utilisées dans les interfaces)
-* copiera velobsProd/resources/icon/marker dans velobsNewVersion/resources/icon/ (icônes associées aux catégories d'observation)
-* copiera velobsProd/lib/php/key.php dans velobsNewVersion/lib/php/ (fichier de config)
-* copiera velobsProd/lib/js/key.js dans velobsNewVersion/lib/js/ (fichier de config)
+Si tout est OK, il fera automatiquement (étapes à faire à la main si vous ne pouvez pas exécuter le script upgradeVelobs.sh sur le serveur où est hébergé velobs) : 
+* copier velobsProd/resources/pictures dans velobsNewVersion/resources (photos associés aux observations)
+* copier velobsProd/resources/images dans velobsNewVersion/resources (logos, images utilisées dans les interfaces)
+* copier velobsProd/resources/icon/marker dans velobsNewVersion/resources/icon/ (icônes associées aux catégories d'observation)
+* copier velobsProd/css/iconmarker.css dans velobsNewVersion/resources/css/ (feuille de style associant des règles d'affichage aux icônes associées aux catégories d'observation)
+* copier velobsProd/lib/php/key.php dans velobsNewVersion/lib/php/ (fichier de config)
+* copier velobsProd/lib/js/key.js dans velobsNewVersion/lib/js/ (fichier de config)
 
 
-Modifier le contenu de velobsNewVersion/lib/php/key.php et velobsNewVersion/lib/js/key.js en fonction du contenu des fichiers respectivement velobsNewVersion/lib/php/key.php.template et velobsNewVersion/lib/js/key.js.template (non nécessaire pour passer de la version 1.2 à 1.3, aucune modification n'y ayant été apportée)
+Modifier le contenu de velobsNewVersion/lib/php/key.php et velobsNewVersion/lib/js/key.js en fonction du contenu des fichiers respectivement velobsNewVersion/lib/php/key.php.template et velobsNewVersion/lib/js/key.js.template (le cas échéant ce sera précisé dans le paragraphe associé à la version de VelObs que vous êtes en train de mettre à jour ci-dessous)
 
-Après cela, le script : 
-* donnera les droits d'écriture sur les répertoires velobsNewVersion/resources/pictures, velobsNewVersion/resources/icons, velobsNewVersion/resources/csv (répertoire où sont enregistrés les fichiers plats contenant les observations en téléchargement)
-* switchera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd)
-* vous demandera d'exécuter le script URL_VelObs/resources/upgrade/upgradeSQL-[NumeroDeVersion].php s'il existe, après vous être connecté avec un compte administrateur sur VelObs. Ce script php permet d'exécuter des requêtes SQL nécessaires à la mise à jour de VelObs
+Après cela, le script (étapes à faire à la main si vous ne pouvez pas exécuter le script upgradeVelobs.sh sur le serveur où est hébergé velobs) : 
+* donnera les droits d'écriture sur les répertoires velobsNewVersion/resources/pictures, velobsNewVersion/resources/icons, velobsNewVersion/resources/csv (répertoire où sont enregistrés les fichiers plats contenant les observations en téléchargement) et velobsNewVersion/resources/css
+* permutera les répertoires velobsProd et velobsNewVersion (velobsProd  sera renommé en velobsProdTimeStamp et velobsNewVersion sera renommé en velobsProd)
+* demandera d'exécuter le script URL_VelObs/resources/upgrade/upgradeSQL-[NumeroDeVersion].php s'il existe, après vous être connecté avec un compte administrateur sur VelObs. Ce script php permet d'exécuter des requêtes SQL nécessaires à la mise à jour de VelObs (le cas échéant ce sera précisé dans le paragraphe associé à la version de VelObs que vous êtes en train de mettre à jour ci-dessous)
 
 **Effacez les scripts dans velobsProd/resources/upgrade/ une fois que vous avez validé la bonne exécution.**
 
@@ -84,8 +85,8 @@ UPDATE status SET color_status = 'black';
 * Attention : ce script installe un déclencheur (trigger) qui peut nécessiter des droits particuliers. Si ces déclencheurs ne sont pas créés, l'historisation ne se fera pas
 
 # Vers la version 1.6.2
-* Vous pouvez passer à la version 1.6.2 uniquement depuis la version 1.6
-* après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_6_2.php pour mettre à jour la base de données (ajout de la fonctionnalité d'inactivation d'un compte, possibilité de lier un modérateur à plusieurs pôles, ajout de la fonctionnalité de soutenir une observation)
+* Vous pouvez passer à la version 1.6.2 uniquement depuis les versions 1.6 et 1.6.1
+* après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_6_2.php pour mettre à jour la base de données (ajout de la fonctionnalité d'inactivation d'un compte, possibilité de lier un modérateur à plusieurs pôles, ajout de la fonctionnalité de voter pour une observation, ajout de la possibilité d'être averti par mail sur mise à jour d'une observation)
 
 # Vers la version 2 (non encore diffusée, en cours de dev)
 	
