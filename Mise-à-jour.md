@@ -91,6 +91,7 @@ UPDATE status SET color_status = 'black';
 # Vers la version 1.6.3
 * Vous pouvez passer à la version 1.6.3 uniquement depuis la version 1.6.2
 * après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_6_3.php pour mettre à jour la base de données (mise à jour de message dans la table translation)
+* le fichier URL_VELOBS/lib/php/key.php doit être mis à jour avec l'ajout des variables PDF_VELOBS_ASSOCIATION_ADDRESS et PDF_VELOBS_ASSOCIATION_LOGO (cf fichier key.php.template, variables utilisées pour construire les exports pdf des observations)
 
 # Vers la version 2 (non encore diffusée, en cours de dev)
 	
