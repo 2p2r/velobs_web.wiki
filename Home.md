@@ -1,4 +1,4 @@
-[Documentation utilisateur/modérateur de VelObs](https://github.com/2p2r/velobs_web/blob/master/V%C3%A9lObs-documentation_utilisateurs.odt)
+[Documentation utilisateur/modérateur de VelObs](https://github.com/2p2r/velobs_web/blob/master/documentation_utilisateurs.md)
 
 [Tutoriel pour les utilisateurs de VelObs](https://huit.re/VelobsTuto)
 
