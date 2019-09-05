@@ -88,5 +88,9 @@ UPDATE status SET color_status = 'black';
 * Vous pouvez passer à la version 1.6.2 uniquement depuis les versions 1.6 et 1.6.1
 * après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_6_2.php pour mettre à jour la base de données (ajout de la fonctionnalité d'inactivation d'un compte, possibilité de lier un modérateur à plusieurs pôles, ajout de la fonctionnalité de voter pour une observation, ajout de la possibilité d'être averti par mail sur mise à jour d'une observation)
 
+# Vers la version 1.6.3
+* Vous pouvez passer à la version 1.6.3 uniquement depuis la version 1.6.2
+* après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_6_3.php pour mettre à jour la base de données (mise à jour de message dans la table translation)
+
 # Vers la version 2 (non encore diffusée, en cours de dev)
 	
