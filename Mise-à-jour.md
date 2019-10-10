@@ -95,7 +95,7 @@ UPDATE status SET color_status = 'black';
 
 # Vers la version 1.7.0
 * Vous pouvez passer à la version 1.7.0 uniquement depuis la version 1.6.3
-* il n'y a rien de spécial à faire pour cette mise à jour
+* il n'y a rien de spécifique à faire pour cette mise à jour
 
 # Vers la version 2 (non encore diffusée, en cours de dev)
 	
