@@ -101,5 +101,9 @@ UPDATE status SET color_status = 'black';
 * Vous pouvez passer à la version 1.7.1 depuis les version 1.6.3 et ultérieur
 * après remplacement des sources, connectez-vous avec un compte administrateur sur VelObs et allez sur la page URL_VelObs/resources/upgrade/upgradeSQL-V1_7_1.php pour mettre à jour la base de données (configuration de l'affichage des observations par défaut selon les priorités)
 
+# Vers la version 1.7.2
+* Vous pouvez passer à la version 1.7.2 depuis les version 1.7.1
+* il n'y a rien de spécifique à faire pour cette mise à jour
+
 # Vers la version 2 (non encore diffusée, en cours de dev)
 	
